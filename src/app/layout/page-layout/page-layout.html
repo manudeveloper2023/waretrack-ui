@@ -1,0 +1,16 @@
+<nav mat-tab-nav-bar [tabPanel]="tabPanel">
+  @for (item of items; track item.url) {
+  <a
+    mat-tab-link
+    [routerLink]="item.url"
+    (click)="activeLink = item.url"
+    [active]="activeLink == item.url"
+  >
+    {{ item.label }}
+  </a>
+  }
+</nav>
+<mat-tab-nav-panel #tabPanel></mat-tab-nav-panel>
+<main>
+  <router-outlet />
+</main>

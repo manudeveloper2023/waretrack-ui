@@ -1,0 +1,19 @@
+.text-area-form {
+  resize: none;
+}
+.item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  width: 30rem;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  border-radius:  1rem;
+}
+
+.item-container {
+  display: grid;
+  place-content: center;
+  min-height: 100vh;
+  width: 100%;
+}
