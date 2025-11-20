@@ -1,0 +1,30 @@
+.app-container {
+  display: grid;
+  place-content: center;
+  height: 100vh;
+  background-color: var(--mat-sys-background);
+  width: 100%;
+}
+.laptop-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 20rem;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  background-color: var(--mat-sys-surface-variant);
+}
+.radio-form {
+  display: flex;
+  gap: 2rem;
+}
+.example-full-width {
+  width: 100%;
+}
+
+input.example-right-align::-webkit-outer-spin-button,
+input.example-right-align::-webkit-inner-spin-button {
+  display: none;
+}
+
